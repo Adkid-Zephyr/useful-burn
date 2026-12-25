@@ -3,7 +3,7 @@ __pycache__/
 .ruff_cache/
 *.pyc
 .env*
-thread.json
-state.json
-comment.txt
+/thread.json
+/state.json
+/comment.txt
 .DS_Store

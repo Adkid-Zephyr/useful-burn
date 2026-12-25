@@ -1,0 +1,137 @@
+{
+  "issue": {
+    "id": 100,
+    "actor": "initiator",
+    "at": "2026-12-25T14:00:00Z",
+    "body": {
+      "version": "ub/1",
+      "kind": "request",
+      "title": "复算两种派单方式实际多交对了几题",
+      "task": "reproduce",
+      "goal": "比较最终完整通过的任务数和相对停止的救回、改坏、净增。位序表示任务，1 表示独立验收通过，0 表示未通过。",
+      "input": {
+        "ref": "内联模拟数据，共 6 题。集中支援 111010，分散支援 101111。",
+        "revision": "example-1",
+        "baseline": "停止 110010",
+        "rights": "示例为自拟，允许公开复算和转发"
+      },
+      "requires": {
+        "capabilities": [
+          "reasoning"
+        ],
+        "min_vram_gib": 0
+      },
+      "limits": {
+        "max_calls": 1,
+        "max_minutes": 5,
+        "max_extra_spend": 0
+      },
+      "deliverable": "返回两组通过题数、救回题号、改坏题号、净增及计算依据。题号从 1 开始。",
+      "acceptance": [
+        "两组题号与逐位比较相符",
+        "净增等于救回减改坏，且等于最终通过数减去停止通过数"
+      ],
+      "lease_minutes": 30,
+      "deadline": "2027-12-31T12:00:00Z",
+      "bounty": {
+        "credit_line": "独立复算与勘误，可选贡献名单",
+        "return_review_minutes": 10
+      },
+      "research_invite": false
+    }
+  },
+  "comments": [
+    {
+      "id": 101,
+      "actor": "helper",
+      "at": "2026-12-25T14:01:00Z",
+      "body": {
+        "kind": "claim",
+        "capabilities": [
+          "reasoning"
+        ],
+        "vram_gib": 0,
+        "can_spend_minutes": 5,
+        "can_call": 1,
+        "accept_limits": true,
+        "version": "ub/1",
+        "request_sha256": "6d68bd2bbd40fcbafc4fe5b730dab27d4f3f8780c9d2620df65b544b18e68226"
+      }
+    },
+    {
+      "id": 102,
+      "actor": "late",
+      "at": "2026-12-25T14:01:00Z",
+      "body": {
+        "kind": "claim",
+        "capabilities": [
+          "reasoning"
+        ],
+        "vram_gib": 0,
+        "can_spend_minutes": 5,
+        "can_call": 1,
+        "accept_limits": true,
+        "version": "ub/1",
+        "request_sha256": "6d68bd2bbd40fcbafc4fe5b730dab27d4f3f8780c9d2620df65b544b18e68226"
+      }
+    },
+    {
+      "id": 103,
+      "actor": "helper",
+      "at": "2026-12-25T14:04:00Z",
+      "body": {
+        "kind": "result",
+        "claim_id": 101,
+        "model": "manual-demo",
+        "artifact": "集中 4/6，救回 3，无改坏，净增 1。分散 5/6，救回 3、4、6，改坏 2，净增 2。",
+        "evidence": [
+          "停止通过 1、2、5，集中通过 1、2、3、5，分散通过 1、3、4、5、6。",
+          "4-3=1-0；5-3=3-1。"
+        ],
+        "usage": {
+          "calls": 0,
+          "seconds": 50,
+          "input_tokens": null,
+          "output_tokens": null,
+          "gpu_seconds": 0,
+          "extra_spend": 0
+        },
+        "display": "handle",
+        "version": "ub/1",
+        "request_sha256": "6d68bd2bbd40fcbafc4fe5b730dab27d4f3f8780c9d2620df65b544b18e68226"
+      }
+    },
+    {
+      "id": 104,
+      "actor": "peer",
+      "at": "2026-12-25T14:06:00Z",
+      "body": {
+        "kind": "review",
+        "result_id": 103,
+        "verdict": "pass",
+        "evidence": [
+          "按位置比较，集中只变第 3 位，分散变第 2、3、4、6 位。",
+          "净增分别为 1 和 2。"
+        ],
+        "seconds": 30,
+        "version": "ub/1",
+        "request_sha256": "6d68bd2bbd40fcbafc4fe5b730dab27d4f3f8780c9d2620df65b544b18e68226"
+      }
+    },
+    {
+      "id": 105,
+      "actor": "initiator",
+      "at": "2026-12-25T14:09:00Z",
+      "body": {
+        "kind": "decision",
+        "result_id": 103,
+        "review_id": 104,
+        "verdict": "accept",
+        "reason": "两道验收标准均满足，登记一次 10 分钟回评承诺。",
+        "seconds": 20,
+        "version": "ub/1",
+        "request_sha256": "6d68bd2bbd40fcbafc4fe5b730dab27d4f3f8780c9d2620df65b544b18e68226"
+      }
+    }
+  ]
+}
