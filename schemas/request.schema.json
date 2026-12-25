@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "version": {
+      "const": "ub/1"
+    },
+    "kind": {
+      "const": "request"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 120,
+      "pattern": "\\S"
+    },
+    "task": {
+      "type": "string",
+      "enum": [
+        "generate",
+        "audit",
+        "reproduce",
+        "verify",
+        "gpu_batch"
+      ]
+    },
+    "goal": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 2600,
+      "pattern": "\\S"
+    },
+    "input": {
+      "type": "object",
+      "properties": {
+        "ref": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400,
+          "pattern": "\\S"
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "\\S"
+        },
+        "baseline": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 1000,
+          "pattern": "\\S"
+        },
+        "rights": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 280,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "ref",
+        "revision",
+        "baseline",
+        "rights"
+      ],
+      "additionalProperties": false
+    },
+    "requires": {
+      "type": "object",
+      "properties": {
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 48,
+            "pattern": "\\S"
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "min_vram_gib": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 192
+        }
+      },
+      "required": [
+        "capabilities",
+        "min_vram_gib"
+      ],
+      "additionalProperties": false
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "max_calls": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 30
+        },
+        "max_minutes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 720
+        },
+        "max_extra_spend": {
+          "const": 0
+        }
+      },
+      "required": [
+        "max_calls",
+        "max_minutes",
+        "max_extra_spend"
+      ],
+      "additionalProperties": false
+    },
+    "deliverable": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 600,
+      "pattern": "\\S"
+    },
+    "acceptance": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 300,
+        "pattern": "\\S"
+      },
+      "minItems": 1,
+      "maxItems": 10,
+      "uniqueItems": true
+    },
+    "lease_minutes": {
+      "type": "integer",
+      "minimum": 5,
+      "maximum": 1440
+    },
+    "deadline": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "Z$"
+    },
+    "bounty": {
+      "type": "object",
+      "properties": {
+        "credit_line": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 180,
+          "pattern": "\\S"
+        },
+        "return_review_minutes": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 120
+        }
+      },
+      "required": [
+        "credit_line",
+        "return_review_minutes"
+      ],
+      "additionalProperties": false
+    },
+    "research_invite": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "version",
+    "kind",
+    "title",
+    "task",
+    "goal",
+    "input",
+    "requires",
+    "limits",
+    "deliverable",
+    "acceptance",
+    "lease_minutes",
+    "deadline",
+    "bounty",
+    "research_invite"
+  ],
+  "additionalProperties": false
+}

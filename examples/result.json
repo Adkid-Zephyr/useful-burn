@@ -1,0 +1,7 @@
+{
+  "kind":"result", "claim_id":101, "model":"manual-demo",
+  "artifact":"集中 4/6，救回 3，无改坏，净增 1。分散 5/6，救回 3、4、6，改坏 2，净增 2。",
+  "evidence":["停止通过 1、2、5，集中通过 1、2、3、5，分散通过 1、3、4、5、6。","4-3=1-0；5-3=3-1。"],
+  "usage":{"calls":0,"seconds":50,"input_tokens":null,"output_tokens":null,"gpu_seconds":0,"extra_spend":0},
+  "display":"handle"
+}

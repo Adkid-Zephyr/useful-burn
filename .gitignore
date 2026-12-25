@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.ruff_cache/
+*.pyc
+.env*
+thread.json
+state.json
+comment.txt
+.DS_Store

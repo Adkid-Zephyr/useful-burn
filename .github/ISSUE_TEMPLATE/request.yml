@@ -1,0 +1,81 @@
+name: 我需要帮忙
+description: 公开求助，适用于一次复算、核对、验证或生成
+title: "[互助] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公开资料才可以贴。请检查原文分享权限，删去密钥、个人信息和未公开稿件。七天内有效，免费互助，不以共同作者或引用作为报酬。发单不代表同意参加研究。
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 任务类型
+      options:
+        - reproduce
+        - audit
+        - verify
+        - generate
+    validations:
+      required: true
+  - type: textarea
+    id: goal
+    attributes:
+      label: 想解决什么
+      placeholder: 例如，论文表格里有 90% 和 72% 两个结果，我想知道分母有什么不同。
+    validations:
+      required: true
+  - type: textarea
+    id: materials
+    attributes:
+      label: 公开材料
+      description: 最多 400 字。大文件请用有权公开的固定版本链接。请勿要求执行代码。
+      placeholder: 100 个样本，有返回 80 个，答对 72 个。
+    validations:
+      required: true
+  - type: textarea
+    id: base
+    attributes:
+      label: 已有答案
+      placeholder: 现在的表格只写了 90%。没有初稿也可填写「暂无」。
+    validations:
+      required: true
+  - type: input
+    id: output
+    attributes:
+      label: 希望收到什么
+      placeholder: 例如，一行复算和一句可以放进图注的话
+    validations:
+      required: true
+  - type: textarea
+    id: checks
+    attributes:
+      label: 验收条件
+      description: 每行一条，最多三条。要能根据材料独立检查。
+      placeholder: |
+        列出两个分母及对应公式
+        说清未返回的样本怎么处理
+    validations:
+      required: true
+  - type: dropdown
+    id: minutes
+    attributes:
+      label: 最长工作时间（分钟）
+      description: 认领后保留 60 分钟。可手算，最多一次模型请求，禁止额外付费。
+      options: ["5", "15", "30"]
+    validations:
+      required: true
+  - type: dropdown
+    id: thanks
+    attributes:
+      label: 我愿意回评（分钟）
+      description: 验收后给接单人回评一份公开材料。填 0 表示只提供可选的贡献记录。
+      options: ["0", "5", "15", "30"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: rights
+    attributes:
+      label: 发布确认
+      options:
+        - label: 我有权分享以上材料，愿意按标准验收，并遵守社区规则。
+          required: true
