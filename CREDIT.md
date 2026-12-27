@@ -15,6 +15,12 @@
 
 **留名自愿。** 原 Issue 是工作凭据。额外的项目名册默认不展示你的账号。希望展示时，在对应 Issue 由本人单独评论 `/credit`；撤回用 `/unlist`。维护者根据原始证据核对角色和更正，争议中的贡献暂缓列入。主动留名不代表同意参加研究、出现在论文中或为论文背书。取消展示也不会让原帖消失。[查看隐私说明](PRIVACY.md)
 
+## 贡献者和赞助
+
+项目维护者核实交付、复核与纠错后，按本人意愿更新[贡献名单](CONTRIBUTORS.md)。提交 PR 的代码贡献还可能出现在 GitHub Contributors 中，具体由 [GitHub 的统计规则](https://docs.github.com/en/repositories/viewing-activity-and-data-for-your-repository/viewing-a-projects-contributors)决定。只有评论或复核也可以登记项目贡献。
+
+**赞助商**　待赞助。**实物与奖金**　暂无。可以直接请人共同完成一件工作，不需要先承诺回报。论文致谢与署名按真实学术贡献确认，与赞助无关。
+
 ## 悬赏怎么兑现
 
 发单人填写 `bounty.credit_line`，说明这份工作会如何记录。另填 `return_review_minutes` 表示自己愿意给交付者回评的时间。网页留空或选「不设置」时只记录贡献，JSON 用 0 表示。正数是一次 **1–120 分钟** 的非现金服务承诺，不可转卖、累加成货币或提取现金。

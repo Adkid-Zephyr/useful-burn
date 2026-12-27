@@ -78,9 +78,11 @@ def status(thread, previous, now, manual_hold=False):
             lines[2] = (
                 "复核未通过。请发单人核对；可用 `/decline 秒数 理由` 或说明异议。"
             )
+        minutes = r["bounty"]["return_review_minutes"]
+        thanks = f"回评 {minutes} 分钟" if minutes else "志愿互助 · 无额外悬赏"
         lines += [
             "",
-            f"**预算**　{r['limits']['max_minutes']} 分钟以内 · 最多 {r['limits']['max_calls']} 次调用 · 零额外付费 · 回评 {r['bounty']['return_review_minutes']} 分钟",
+            f"**预算**　{r['limits']['max_minutes']} 分钟以内 · 最多 {r['limits']['max_calls']} 次调用 · 零额外付费 · {thanks}",
             f"**截止**　{r['deadline']}（UTC）　·　{len(r['acceptance'])} 条验收条件",
         ]
         if "worker" in st:

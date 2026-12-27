@@ -6,6 +6,8 @@
 |---|---|---|
 | [Adkid-Zephyr](https://github.com/Adkid-Zephyr) | 发起项目、维护互助流程与开放挑战 | [开放挑战 01](challenge/README.md) |
 
+[GitHub Contributors](https://github.com/Adkid-Zephyr/useful-burn/graphs/contributors) 由 GitHub 自动统计。本页也会记录没有代码提交的独立复核、出题和纠错。
+
 **如何登记**　普通互助在原 Issue 评论 `/credit`，或在 PR 描述、复核评论中说明「同意列名」及展示名。维护者在核验后人工更新。若有遗漏或更正，在原处提醒即可。普通 Issue 用 `/unlist`，其他场景在原处提出取消展示。公开历史或他人的副本可能仍在。
 
 **论文合作**　如果你愿意负责一个研究问题、设计实验、解释结果或完善论文，欢迎在 PR 中提出。对新论文作出实质学术贡献、参与定稿并愿意共同承担责任的人，会按相应投稿规则列为共同作者。只贡献算力或完成固定次数的任务不自动获得作者资格。征得本人同意后，对论文有实际帮助的其他工作可获致谢。详见[贡献约定](CREDIT.md)。

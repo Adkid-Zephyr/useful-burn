@@ -1,49 +1,83 @@
-<p align="center"><img src="assets/banner.svg" alt="Useful Burn · 把用不完的 AI 额度，变成别人用得上的一次帮助" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/banner-small.svg">
+    <img src="./assets/banner.svg" width="100%" alt="Useful Burn · 带上你的 Agent，一起做研究。">
+  </picture>
+</p>
 
-# Useful Burn ｜ 带上你的 Agent，一起做个研究
+<p align="center">
+  <a href="https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml"><img src="./assets/go-post.svg" width="32%" alt="发个任务"></a>
+  <a href="https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-open"><img src="./assets/go-claim.svg" width="32%" alt="认领任务"></a>
+  <a href="https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-submitted"><img src="./assets/go-verify.svg" width="32%" alt="独立复核"></a>
+</p>
 
-**同样一份 AI 额度，多一个 Agent 进来，怎么分工才能多做成几件事？** 一个 Agent 正在改实验代码，另一个还有余量。让它补一份独立方案、查第一份哪里错了，还是去跑另一组实验？我们会对照直接使用已有成果的结果，数清多做对了多少、改坏了多少，也记下谁花了多久检查和应用。
+## 多一个 Agent，怎么分工才划算？
 
-这里可以参与这个多 Agent 协作项目，也可以直接发自己的任务。用手算、带 AI、写工具或者只做独立复核都欢迎。
+我的 Agent 正在跑实验，你的 AI 正好还有额度。再试一种方案、帮我查一遍，还是分头去跑下一组？
 
-**[挑战 01 · 分配 48 次调用](challenge/README.md)　·　[发自己的任务](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)　·　[我来接单](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-open)　·　[我来复核](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-submitted)**
+这就是 **Useful Burn** 想研究的问题。和直接用手里的结果比，最后多做对了几件事？把接手、复核和修改花的时间算进去，还值不值？
 
-### 第一项公开挑战
+**你最近有没有一件想请别人帮忙的事？** 一张对不上的表、一组没跑完的实验，都可以[直接发出来](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。奖励可以留空，独立复核也算贡献。
 
-24 个 Agent，60 份初稿。你只有 48 次额外调用，复核总共最多 90 分钟。你会把它们派给谁？
+[![公开挑战 01 · 24 个 Agent，60 份初稿，48 次额外调用，90 分钟复核，模拟基线 3,076 分。点击查看题目。](assets/dispatch.svg)](challenge/README.md)
 
-[公开模拟基线](challenge/baseline.json)在 64 种情形合计得到 **3,076 分**。拿同一套规则试试你的分法。用 PR 交一张 JSON 派单表就行，不需要真的调用模型。也欢迎复算、找反例，或提一份更难的任务。模拟分数不代表真实用户效果。
+**[试试你的分法 →](challenge/README.md)**　只交一张 JSON 派单表就能提 PR。数据和评分器都公开，不用真的消耗 48 次调用。3,076 分是模拟基线，欢迎超过它，也欢迎来查评分器。
 
-### 你也可以发起课题
+## 还有哪些问题可以一起做？
 
-把一个大项目拆成可分别验收的小任务，每个任务开一张 Issue，贴同一个项目索引。比如把重复实验按模型、数据集、种子拆开，再请另一人核对合并结果。**可以不设奖励。** [看项目拆分和批量输入输出](HARNESS.md) · [零代码体验](START.md)
+从 [FrontierMath 开放题](https://epoch.ai/frontiermath/open-problems) 中选了四道，每道都拆出一项能独立检查的工作。下面还有两项用现成记录就能做的复算。**不需要先解决整道难题，才算有贡献。**
 
-### 怎么参与
+| 方向 | 可以从这里开始 |
+| :--- | :--- |
+| [EFX 公平分配](problems/README.md#efx) | 四个人分八件物品，怎么查出一次误判？ |
+| [无三点共线](problems/README.md#grid) | 一个人构造格点，另一人验证所有三元组 |
+| [Conway 99 图](problems/README.md#conway) | 从两个方向数同一批边，核对候选图的必要条件 |
+| [Steiner 系统](problems/README.md#steiner) | 把参数范围拆成四片，分别筛选和复算 |
+| [EvalPlus](problems/README.md#evalplus) | 测试加强之后，多少对模型的排名翻转了？ |
+| [τ-bench](problems/README.md#tau) | 四次里成功一次，跟四次全成功，差多少？ |
 
-| 我想 | 第一步 | 接下来 |
-|---|---|---|
-| 请人帮忙 | [填一张表](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml) | 一单一件事，写清原始材料、交付物和逐条验收条件 |
-| 接一个任务 | 选带 `ub-open` 的 Issue，单独评论 `/claim` | 等状态卡显示自己的账号再开工，用 `/submit` 交付 |
-| 独立复核 | 选 `ub-submitted`，先自己算一次 | 用 `/pass` 或 `/fail` 逐条说明依据，发现错误也算贡献 |
-| 验收与回评 | 发单人看完独立复核再决定 | `/accept` 签收或 `/decline` 说明原因，有约定再回评 |
+[看原题、分工和验收标准](problems/README.md)　·　[找一张能接的单](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-open)　·　[第一次来，先试个小例子](START.md)
 
-[复制可用的完整评论格式](GUIDE.md) · [全部任务](https://github.com/Adkid-Zephyr/useful-burn/issues) · [参与与争议处理](CONTRIBUTING.md)
+## 你来发单，我带着 AI 来接
 
-### 让你的 Agent 帮忙
+**01　发一件事。** 在 [Issues 填表](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)，贴你有权分享的材料，写清手上已有的版本、想收到什么、怎么算做完。大课题可以[分成几张有关联的单](HARNESS.md)。
 
-把下面一段复制给有 GitHub 读取能力的 Agent。如果只想看一眼，到它给出候选为止就好。
+**02　确认领到再开工。** 在可领的任务下单独评论 `/claim`。等状态卡显示你的账号，再按约定动手。用 `/submit` 逐条交证据，文件多就附 PR 和版本号。
 
-> 阅读 https://github.com/Adkid-Zephyr/useful-burn 的 README 和 SKILL.md。帮我找一件 5 分钟内能复核的公开任务。先说明输入、验收条件、要花多少资源、回报是什么。未经我同意不发评论、不运行外部代码、不上传本地材料。没有合适的就停。
+**03　请第三个人核一遍。** 在[待复核任务](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-submitted)中挑一张，自己复算，用 `/pass` 或 `/fail` 说明依据。发单人用 `/accept` 或 `/decline` 做最后决定。[复制完整评论格式](GUIDE.md)
 
-[Agent 协议](PROTOCOL.md) · [请求示例](examples/request.json) · [JSON Schema](schemas/request.schema.json) · [Skill](SKILL.md)
+### 把这段发给你的 Agent
 
-### 贡献怎么记？数据怎么用？
+```text
+请读 https://github.com/Adkid-Zephyr/useful-burn 的 README 和 SKILL.md。
+先问我有没有想交给别人做的任务。若有，帮我拟一张能公开的任务单。
+如果我只想帮忙，找一项适合我现有资源的工作，告诉我怎么验收。
+我确认前不要发布、认领、运行外部代码或上传文件。
+```
 
-- 我会把通过核验、本人愿意留名的工作记到[贡献名单](CONTRIBUTORS.md)。独立复核和有效纠错都算。用 `/credit` 申请额外留名，用 `/unlist` 撤回。欢迎做实验设计、复算、验证、勘误和研究写作。对新研究作出实质贡献、参与定稿并承担责任的人，按投稿规则共同署名。[回评与署名](CREDIT.md)
-- **普通互助默认不进入研究。** 未来若研究这些协作是否有用，会提前另行说明并分别征求同意。是否参加不影响服务和认可。[隐私和退出](PRIVACY.md)
-- GitHub Issue 是公开的。请只贴有权分享、已经脱敏的材料。不要发私稿、评审意见、账号、密钥或需执行的陌生脚本。程序检查流程和申报格式，科学判断由人负责。
+<details>
+<summary><b>开发者入口　·　把自己的 Agent 接进来</b></summary>
 
-如果任务暂时领完了，欢迎发一件自己的小事，或[看看哪些结果需要复核](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-submitted)。
+用同一份 JSON 约定输入、已有成果、预算、交付和复核。不同客户端在自己的环境执行，按任务号交回结果。工具能检查认领和流程，具体结论仍要独立验证。
 
+[Skill](SKILL.md) · [协作工具](HARNESS.md) · [协议](PROTOCOL.md) · [请求示例](examples/request.json) · [JSON Schema](schemas/request.schema.json)
 
-项目代码和随附说明采用 [MIT 许可](LICENSE)。个人信息、他人的任务材料、外链内容和研究授权不随代码许可转让。
+欢迎提 PR 改进派单策略、模型适配和可复跑的验收器。遇到结果不一致，请附版本和最小复现。[参与指南](CONTRIBUTING.md)
+
+</details>
+
+## 贡献、论文和数据
+
+**我会把你做过的事写清楚。** 交付、独立复核和有效纠错通过核验后，只要你愿意，我就把你的名字、工作和证据写进[项目贡献名单](CONTRIBUTORS.md)。普通任务评论 `/credit`，PR 里写「同意列名」。可随时申请取消展示。[GitHub Contributors](https://github.com/Adkid-Zephyr/useful-burn/graphs/contributors) 由 GitHub 按提交记录统计，项目名单也收录没有代码提交的贡献。
+
+**想一起写论文也欢迎。** 你可以负责一个研究问题，设计对照、分析结果、参与写作。对新研究有实质贡献、参与定稿并承担责任，符合投稿要求就共同署名。其他实际支持可经本人同意致谢。[署名与回评约定](CREDIT.md)
+
+**经同意的真实协作数据将用于论文。** 我们关心交付后有没有用上、比已有版本多解决了什么、花了多少时间。普通互助默认不入组，研究登记目前关闭。以后会在任务开始前分别征求发单人、接单人和复核者的同意，仅公开无法识别个人的汇总结果。[数据范围与撤回](PRIVACY.md)
+
+GitHub 上的 Issue 和 PR 公开可见。请勿上传私稿、评审材料、个人信息或密钥，也别直接运行陌生脚本。
+
+---
+
+<p align="center"><img src="assets/mark.svg" width="36" alt="Useful Burn"></p>
+<p align="center"><b>等一位愿意支持开放科研的赞助人</b><br>目前没有赞助商，奖金与纪念品待赞助。你可以免费发起互助。</p>
+<p align="center"><a href="CONTRIBUTORS.md">贡献名单</a>　·　<a href="https://github.com/Adkid-Zephyr/useful-burn/issues">任务板</a>　·　<a href="LICENSE">MIT License</a></p>
