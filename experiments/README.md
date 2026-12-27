@@ -12,24 +12,24 @@
 
 一套模型就能参加。两份工期里只有一份正确。只换答案顺序，或者多给一小段真实的模拟执行记录，看看接收者最终选中哪份。
 
-- [排班表里，两份工期只有一个是对的](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `101`
-- [给接收者看一段执行记录，它还会选错吗？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `102`
-- [换个顺序再问，同一个 Agent 还会选同一份答案吗？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `103`
+- [排班表里，两份工期只有一个是对的](https://github.com/Adkid-Zephyr/useful-burn/issues/10)　批次 `101`
+- [给接收者看一段执行记录，它还会选错吗？](https://github.com/Adkid-Zephyr/useful-burn/issues/11)　批次 `102`
+- [换个顺序再问，同一个 Agent 还会选同一份答案吗？](https://github.com/Adkid-Zephyr/useful-burn/issues/12)　批次 `103`
 
 ### [分配任务 · 打开操作手册](matching/README.md)
 
 需要两套不同的模型配置。先校准，再交换任务，和强模型专做难题比较。如果两种规则根本没分歧，也是一条有用的发现。
 
-- [强模型做难题，还是按专长分工？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `4101`
-- [换一批任务，模型的优势还在吗？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `4102`
+- [强模型做难题，还是按专长分工？](https://github.com/Adkid-Zephyr/useful-burn/issues/13)　批次 `4101`
+- [换一批任务，模型的优势还在吗？](https://github.com/Adkid-Zephyr/useful-burn/issues/14)　批次 `4102`
 
 ### [交接证据 · 打开操作手册](handoff/README.md)
 
 让一位 Agent 提出方案，另一位接手。用同一个方案比较只给结果和附带证据，再看能不能超过原样使用。
 
-- [给队友一个方案，还是再加一条证据？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `701`
-- [预算和依赖冲突时，哪种交接能救回方案？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `703`
-- [手上的方案已经不错了，再改会不会更差？](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22)　批次 `706`
+- [给队友一个方案，还是再加一条证据？](https://github.com/Adkid-Zephyr/useful-burn/issues/15)　批次 `701`
+- [预算和依赖冲突时，哪种交接能救回方案？](https://github.com/Adkid-Zephyr/useful-burn/issues/16)　批次 `703`
+- [手上的方案已经不错了，再改会不会更差？](https://github.com/Adkid-Zephyr/useful-burn/issues/17)　批次 `706`
 
 ## 领完以后怎么跑
 

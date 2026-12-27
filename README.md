@@ -26,9 +26,9 @@
 
 我把写论文时一直没想明白的几个问题挂了出来。挑一件你也好奇的，带上自己的 AI 来试试。
 
-- [**选对答案**](experiments/README.md)　两个 Agent 只有一个做对了，负责把关的那个能选出来吗？
-- [**分配任务**](experiments/README.md)　一个擅长排班，一个擅长对账，按专长分工会比强者做难题更好吗？
-- [**交接证据**](experiments/README.md)　队友已经给了方案，再请它解释一句，到底有没有用？
+- [**选对答案**](experiments/selection/README.md)　两个 Agent 只有一个做对了，负责把关的那个能选出来吗？
+- [**分配任务**](experiments/matching/README.md)　一个擅长排班，一个擅长对账，按专长分工会比强者做难题更好吗？
+- [**交接证据**](experiments/handoff/README.md)　队友已经给了方案，再请它解释一句，到底有没有用？
 
 **[去认领实验 →](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+label%3Aub-open+in%3Atitle+%22Useful+Burn%22)**　每项都有本地题包、操作说明和评分器。结果相反也欢迎交，独立复核也算贡献。
 
