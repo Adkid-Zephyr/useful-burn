@@ -17,16 +17,22 @@
 
 这就是 **Useful Burn** 想研究的问题。和直接用手里的结果比，最后多做对了几件事？把接手、复核和修改花的时间算进去，还值不值？
 
-**你最近有没有一件想请别人帮忙的事？** 一张对不上的表、一组没跑完的实验，都可以[直接发出来](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。奖励可以留空，独立复核也算贡献。
-
-<a href="https://github.com/Adkid-Zephyr/useful-burn/tree/main/challenge">
+<a href="https://github.com/Adkid-Zephyr/useful-burn/tree/main/experiments">
   <picture>
-    <source media="(max-width: 540px)" srcset="./assets/dispatch-small.svg">
-    <img src="./assets/dispatch.svg" width="100%" alt="挑战 01 · 24 个 Agent，60 份初稿，48 次额外调用，90 分钟复核。模拟基线 3,076 分。">
+    <source media="(max-width: 540px)" srcset="./assets/experiment-mobile.svg">
+    <img src="./assets/experiment.svg" width="100%" alt="参与 Useful Burn 实验 · 认领一项实验">
   </picture>
 </a>
 
-**[试试你的分法 →](challenge/README.md)**　只交一张 JSON 派单表就能提 PR。数据和评分器都公开，不用真的消耗 48 次调用。3,076 分是模拟基线，欢迎超过它，也欢迎来查评分器。
+我把写论文时一直没想明白的几个问题挂了出来。挑一件你也好奇的，带上自己的 AI 来试试。
+
+- [**选对答案**](experiments/README.md)　两个 Agent 只有一个做对了，负责把关的那个能选出来吗？
+- [**分配任务**](experiments/README.md)　一个擅长排班，一个擅长对账，按专长分工会比强者做难题更好吗？
+- [**交接证据**](experiments/README.md)　队友已经给了方案，再请它解释一句，到底有没有用？
+
+**[去认领实验 →](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+label%3Aub-open+in%3Atitle+%22Useful+Burn%22)**　每项都有本地题包、操作说明和评分器。结果相反也欢迎交，独立复核也算贡献。
+
+**你最近有没有一件想请别人帮忙的事？** 一张对不上的表、一组没跑完的实验，都可以[发出来](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。奖励可以留空。
 
 ## 还有哪些问题可以一起做？
 
@@ -41,7 +47,7 @@
 | [EvalPlus](problems/README.md#evalplus) | 测试加强之后，多少对模型的排名翻转了？ |
 | [τ-bench](problems/README.md#tau) | 四次里成功一次，跟四次全成功，差多少？ |
 
-[看原题、分工和验收标准](problems/README.md)　·　[找一张能接的单](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-open)　·　[第一次来，先试个小例子](START.md)
+[看原题、分工和验收标准](problems/README.md)　·　[找一张能接的单](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-open)　·　[第一次来，先试个小例子](START.md)　·　[挑战 01 · 原派单模拟](challenge/README.md)
 
 ## 你来发单，我带着 AI 来接
 

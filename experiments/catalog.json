@@ -1,0 +1,82 @@
+[
+  {
+    "experiment": "selection",
+    "seed": 101,
+    "title": "排班表里，两份工期只有一个是对的",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/selection/pick.py prepare 101 run101",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "selection",
+    "seed": 102,
+    "title": "给接收者看一段执行记录，它还会选错吗？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/selection/pick.py prepare 102 run102",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "selection",
+    "seed": 103,
+    "title": "换个顺序再问，同一个 Agent 还会选同一份答案吗？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/selection/pick.py prepare 103 run103",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "matching",
+    "seed": 4101,
+    "title": "强模型做难题，还是按专长分工？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/matching/matching.py prepare run4101 --seed 4101",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "matching",
+    "seed": 4102,
+    "title": "换一批任务，模型的优势还在吗？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/matching/matching.py prepare run4102 --seed 4102",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "handoff",
+    "seed": 701,
+    "title": "给队友一个方案，还是再加一条证据？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/handoff/handoff.py prepare run701 --seed 701",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "handoff",
+    "seed": 703,
+    "title": "预算和依赖冲突时，哪种交接能救回方案？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/handoff/handoff.py prepare run703 --seed 703",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  },
+  {
+    "experiment": "handoff",
+    "seed": 706,
+    "title": "手上的方案已经不错了，再改会不会更差？",
+    "issue": "https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+%22Useful+Burn%22",
+    "prepare": "python3 experiments/handoff/handoff.py prepare run706 --seed 706",
+    "manual_calls_cap": 4,
+    "minutes_cap": 30,
+    "extra_spend": 0
+  }
+]

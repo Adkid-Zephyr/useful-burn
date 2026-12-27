@@ -7,3 +7,8 @@ __pycache__/
 /state.json
 /comment.txt
 .DS_Store
+
+# Local experimental receipts. Share selected, reviewed data only.
+run[0-9]*/
+run-a/
+run-b/

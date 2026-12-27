@@ -85,6 +85,21 @@ class Loop(TestCase):
             ub.root_payload(self.root)["bounty"]["return_review_minutes"], 0
         )
 
+    def test_explicit_multi_agent_budget(self):
+        text = self.root["body"]
+        self.assertEqual(ub.root_payload(self.root)["limits"]["max_calls"], 1)
+        for count in (1, 2, 3, 4, 5):
+            self.root["body"] = text.replace(
+                "### 我愿意", f"### 最多模型请求（次）\n\n{count}\n\n### 我愿意"
+            )
+            if count <= 4:
+                self.assertEqual(
+                    ub.root_payload(self.root)["limits"]["max_calls"], count
+                )
+            else:
+                with self.assertRaises(ValueError):
+                    ub.root_payload(self.root)
+
     def test_exchange(self):
         self.happy()
         self.send("b", "/redeem 不允许抢回评")

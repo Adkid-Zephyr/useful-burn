@@ -60,8 +60,17 @@ body:
     id: minutes
     attributes:
       label: 最长工作时间（分钟）
-      description: 认领后保留 60 分钟。可手算，最多一次模型请求，禁止额外付费。
+      description: 认领后保留 60 分钟。可以手算，禁止额外付费。
       options: ["5", "15", "30"]
+    validations:
+      required: true
+  - type: dropdown
+    id: calls
+    attributes:
+      label: 最多模型请求（次）
+      description: 普通互助默认 1 次。多 Agent 实验按整组总次数设上限，实际可少用，不得超出个人授权。
+      options: ["1", "2", "3", "4"]
+      default: 0
     validations:
       required: true
   - type: dropdown

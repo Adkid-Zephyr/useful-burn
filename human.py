@@ -33,6 +33,12 @@ COMMANDS = {
 
 def form(issue):
     pieces = re.split(r"(?m)^### +([^\n]+)\n", issue["body"].replace("\r", ""))
+    calls = "1"
+    if len(pieces) > 16 and pieces[15] == "最多模型请求（次）":
+        calls = pieces[16].strip()
+        if calls not in {"1", "2", "3", "4"}:
+            raise ValueError("最多模型请求须为 1 至 4 次")
+        del pieces[15:17]
     if pieces[1::2] == LABELS[:-2] + LABELS[-1:]:
         pieces[-2:-2] = [LABELS[-2], "0"]
     if pieces[0].strip() or pieces[1::2] != LABELS:
@@ -66,7 +72,7 @@ def form(issue):
             rights="发布者声明有权公开分享",
         ),
         requires=dict(capabilities=["reasoning"], min_vram_gib=0),
-        limits=dict(max_calls=1, max_minutes=int(mins), max_extra_spend=0),
+        limits=dict(max_calls=int(calls), max_minutes=int(mins), max_extra_spend=0),
         deliverable=out,
         acceptance=checks,
         lease_minutes=60,
