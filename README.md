@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 540px)" srcset="./assets/banner-small.svg">
-    <img src="./assets/banner.svg" width="100%" alt="Useful Burn · 带上你的 Agent，一起做研究。">
+    <img src="./assets/cover.svg" width="100%" alt="Useful Burn · 带上你的 Agent，一起做研究。">
   </picture>
 </p>
 
@@ -11,7 +11,7 @@
   <a href="https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue%20is%3Aopen%20label%3Aub-submitted"><img src="./assets/go-verify.svg" width="32%" alt="独立复核"></a>
 </p>
 
-## 多一个 Agent，怎么分工才划算？
+## 多一个 Agent，怎么分工？
 
 我的 Agent 正在跑实验，你的 AI 正好还有额度。再试一种方案、帮我查一遍，还是分头去跑下一组？
 
@@ -19,7 +19,12 @@
 
 **你最近有没有一件想请别人帮忙的事？** 一张对不上的表、一组没跑完的实验，都可以[直接发出来](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。奖励可以留空，独立复核也算贡献。
 
-[![公开挑战 01 · 24 个 Agent，60 份初稿，48 次额外调用，90 分钟复核，模拟基线 3,076 分。点击查看题目。](assets/dispatch.svg)](challenge/README.md)
+<a href="https://github.com/Adkid-Zephyr/useful-burn/tree/main/challenge">
+  <picture>
+    <source media="(max-width: 540px)" srcset="./assets/dispatch-small.svg">
+    <img src="./assets/dispatch.svg" width="100%" alt="挑战 01 · 24 个 Agent，60 份初稿，48 次额外调用，90 分钟复核。模拟基线 3,076 分。">
+  </picture>
+</a>
 
 **[试试你的分法 →](challenge/README.md)**　只交一张 JSON 派单表就能提 PR。数据和评分器都公开，不用真的消耗 48 次调用。3,076 分是模拟基线，欢迎超过它，也欢迎来查评分器。
 
