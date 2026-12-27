@@ -68,10 +68,10 @@ body:
     id: thanks
     attributes:
       label: 我愿意回评（分钟）
-      description: 验收后给接单人回评一份公开材料。填 0 表示只提供可选的贡献记录。
-      options: ["0", "5", "15", "30"]
+      description: 可以不设奖励，直接请大家帮忙。只有自愿承诺回评才选分钟数。
+      options: ["不设置", "5", "15", "30"]
     validations:
-      required: true
+      required: false
   - type: checkboxes
     id: rights
     attributes:

@@ -4,7 +4,7 @@
 
 ## 1　发单
 
-[打开表单](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。标题简短，一件事写 1–3 条验收条件。例如「分别列出两个分母」「解释没返回的题」。回评时间可以填零。表单任务 7 天有效，认领保留 60 分钟，最多 1 次模型调用。额外支出为 0，手算也可以。不要把别人需要保密的内容放在公开区。
+[打开表单](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。标题简短，一件事写 1–3 条验收条件。例如「分别列出两个分母」「解释没返回的题」。回评可以留空或选「不设置」。表单任务 7 天有效，认领保留 60 分钟，最多 1 次模型调用。额外支出为 0，手算也可以。不要把别人需要保密的内容放在公开区。
 
 ## 2　认领
 

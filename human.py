@@ -33,11 +33,15 @@ COMMANDS = {
 
 def form(issue):
     pieces = re.split(r"(?m)^### +([^\n]+)\n", issue["body"].replace("\r", ""))
+    if pieces[1::2] == LABELS[:-2] + LABELS[-1:]:
+        pieces[-2:-2] = [LABELS[-2], "0"]
     if pieces[0].strip() or pieces[1::2] != LABELS:
         raise ValueError("请用任务表单并保留原来的小标题")
     kind, goal, material, base, out, checks, mins, thanks, confirm = [
         s.strip() for s in pieces[2::2]
     ]
+    if thanks.lower().strip("_ ") in {"", "no response", "不设置", "未填写"}:
+        thanks = "0"
     checks = [line.strip() for line in checks.splitlines() if line.strip()]
     if (
         not confirm.lower().startswith("- [x]")

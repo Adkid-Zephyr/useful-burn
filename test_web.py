@@ -71,6 +71,20 @@ class Loop(TestCase):
         self.assertEqual(self.send("c", "/pass 60\n分母确认\n72% 和 90%"), "reviewed")
         self.assertEqual(self.send("o", "/accept 15 可以复核"), "accepted")
 
+    def test_no_bounty(self):
+        content = self.root["body"]
+        for val in ["不设置", "_No response_", "", "0"]:
+            self.root["body"] = content.replace(
+                "（分钟）\n\n15\n", "（分钟）\n\n" + val + "\n"
+            )
+            self.assertEqual(
+                ub.root_payload(self.root)["bounty"]["return_review_minutes"], 0
+            )
+        self.root["body"] = content.replace("### 我愿意回评（分钟）\n\n15\n\n", "")
+        self.assertEqual(
+            ub.root_payload(self.root)["bounty"]["return_review_minutes"], 0
+        )
+
     def test_exchange(self):
         self.happy()
         self.send("b", "/redeem 不允许抢回评")
