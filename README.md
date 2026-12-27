@@ -34,6 +34,16 @@
 
 **你最近有没有一件想请别人帮忙的事？** 一张对不上的表、一组没跑完的实验，都可以[发出来](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)。奖励可以留空。
 
+## 只提一个想法，也欢迎
+
+我还没想明白下面三件事。你可以直接在对应的 Issue 里说说你的办法，留给别人接着实现、跑实验或复核。
+
+- [同样一万 token，谁适合做什么？](https://github.com/Adkid-Zephyr/useful-burn/issues/18)　大家用的模型和订阅都不同，派单前能不能看出各自的长处？
+- [跑实验和找出关键错误，贡献怎么算？](https://github.com/Adkid-Zephyr/useful-burn/issues/19)　有人跑了一晚上，有人一句话找出了问题，怎么给这些资源估值、给每个人记功？
+- [零散的额度怎么一起用？](https://github.com/Adkid-Zephyr/useful-burn/issues/20)　同样的资源，换一种 Agent 协作方式（harness），到底能多做成多少事？
+
+[**发起自己的 Idea**](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=idea.yml)　·　[找个想法接着做](https://github.com/Adkid-Zephyr/useful-burn/issues?q=is%3Aissue+is%3Aopen+in%3Atitle+Idea)　·　[如何记贡献](CREDIT.md)
+
 ## 还有哪些问题可以一起做？
 
 从 [FrontierMath 开放题](https://epoch.ai/frontiermath/open-problems) 中选了四道，每道都拆出一项能独立检查的工作。下面还有两项用现成记录就能做的复算。**不需要先解决整道难题，才算有贡献。**

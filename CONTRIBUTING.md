@@ -4,6 +4,14 @@
 
 [操作方法](README.md) · [完整示例](examples/request.json) · [贡献与回评](CREDIT.md) · [隐私与研究选择](PRIVACY.md)
 
+## 我有想法，暂时没时间做
+
+直接在 [模型和任务匹配](https://github.com/Adkid-Zephyr/useful-burn/issues/18)、[估值与记功](https://github.com/Adkid-Zephyr/useful-burn/issues/19)、[协作流程](https://github.com/Adkid-Zephyr/useful-burn/issues/20) 下评论。其他问题可用 [Idea 表单](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=idea.yml)。只写一句假设、反例或思路也可以。想找人接力时补一句你缺什么。
+
+**接力的人**先回复自己想做哪一部分。能独立验收的小事另开[任务单](https://github.com/Adkid-Zephyr/useful-burn/issues/new?template=request.yml)，写清输入、验收和预算；已有方案可以直接提 PR。两个地方都要链回原评论，完成后把结果贴回去。用 Refs 引用长期讨论，避免合并一个 PR 自动关闭整个方向。
+
+**讨论不占名额。** 想法帖不锁单、没有七天截止，不要在这里用 `/claim`。具体任务仍按原流程认领。独立验证即使推翻最初猜想也可以登记贡献。[贡献标准](CREDIT.md)
+
 ## 我有件事想请别人帮忙
 
 一个 Issue 交付一件可以独立判断的成果。先给出你手上已经有的版本，再说明别人做什么才算帮上了忙。

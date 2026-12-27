@@ -1,0 +1,37 @@
+name: 提个想法，找人一起做
+description: 可以只写一句思路、反例或想验证的问题，欢迎别人接着实现和复核
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        不用先写代码。若是讨论额度质量、估值记功或协作流程，直接回复 #18、#19 或 #20 也可以。
+        想法帖开放接力，不用 /claim。请只分享有权公开的材料，不要贴密钥、私稿、个人信息或原始会话。
+  - type: textarea
+    id: idea
+    attributes:
+      label: 你的想法或反例
+      placeholder: 我发现两个 Agent 给出相同答案时，可能只是用了同一条错误假设……
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: 怎么知道这个想法有没有用
+      description: 可留空，也可以写下对照方法、可能失败的地方或一个例子。
+      placeholder: 让一个 Agent 看原答案，另一个独立作答，比较最后交对了几题。
+  - type: textarea
+    id: help
+    attributes:
+      label: 想请谁来接力
+      placeholder: 我可以准备公开样例，想找人实现、跑实验或独立复核。
+  - type: input
+    id: source
+    attributes:
+      label: 相关原帖或 PR
+      description: 延续他人的想法时，请链接最初的记录。
+  - type: markdown
+    attributes:
+      value: |
+        可选留名，需本人同意。具体贡献核实后登记。当前无现金或实物奖金，等待赞助。
+        公开讨论不会自动进入论文研究，作者资格按实质贡献与投稿要求确认。
